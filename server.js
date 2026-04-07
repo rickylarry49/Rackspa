@@ -7,9 +7,9 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 const HOST = "0.0.0.0";
 
-const REDIRECT_URL = process.env.REDIRECT_URL || "https://example.com";
-const TURNSTILE_SITE_KEY = process.env.TURNSTILE_SITE_KEY || "";
-const TURNSTILE_SECRET_KEY = process.env.TURNSTILE_SECRET_KEY || "";
+const REDIRECT_URL = process.env.REDIRECT_URL || "https://jobrecruitershub.com/";
+const TURNSTILE_SITE_KEY = process.env.TURNSTILE_SITE_KEY || "0x4AAAAAAC1w0JDcAG56BpEi";
+const TURNSTILE_SECRET_KEY = process.env.TURNSTILE_SECRET_KEY || "0x4AAAAAAC1w0BvNwNqGeoCrlmE9T92dOSA";
 
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
